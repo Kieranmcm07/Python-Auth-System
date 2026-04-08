@@ -1,6 +1,10 @@
+# Made by @Kieranmcm07
+
 import json
 import hashlib
 import os
+
+# Set the file name for storing user data in a JSON file format.
 
 file_name = "users.json"
 
@@ -24,6 +28,7 @@ def save_users(users):
 def hash_pass(password):
     return hashlib.sha256(password.encode()).hexdigest()
 
+# Signup function
 
 def signup(users):
     print("\nSignup")
@@ -42,6 +47,7 @@ def signup(users):
     print("account created")
     return users
 
+# Login function
 
 def login(users):
     print("\nLogin")
@@ -57,6 +63,7 @@ def login(users):
     else:
         print("user not found")
 
+# Main function
 
 def main():
     users = load_users()
